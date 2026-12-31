@@ -4,6 +4,8 @@ A construction and ecology game in the browser. You build a meadow on a gridded,
 
 Premise: Richard Brautigan's 1967 poem "All Watched Over by Machines of Loving Grace" (referenced and paraphrased, never quoted), crossed with the secreted, hairy architecture of François Roche / R&Sie(n). The optional layer draws on Deleuze & Guattari, Simondon, Ashby, Bateson, Wiener, Morin, Lovelock & Margulis (Gaia), and poets from Virgil to John Clare. You never need it to play.
 
+**[▶ Play](https://bamicallef35-netizen.github.io/cybernetic-meadow/)**: it runs in the browser, with nothing to install.
+
 ## Run locally
 
 No build step. Any static server works:
